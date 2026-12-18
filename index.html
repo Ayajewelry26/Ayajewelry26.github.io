@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Aya Jewelry collection of personalized pieces.">
+  <title>Aya Jewelry | The Collection</title>
+  <style>
+    :root{--ink:#201d1a;--paper:#f8f6f2;--gold:#9b7945;--line:#dfd7c9}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Georgia,serif}a{color:inherit;text-decoration:none}button{font:inherit}
+    .announcement{background:#23201d;color:#f9f5ea;text-align:center;padding:.55rem 1rem;font:12px/1.4 Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase}
+    header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem clamp(1.2rem,5vw,5rem);border-bottom:1px solid var(--line)}
+    .wordmark{display:flex;align-items:center;gap:.75rem}.monogram{display:grid;place-items:center;width:2.8rem;height:2.8rem;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font:italic 21px Georgia,serif;letter-spacing:-.12em;padding-right:.12em}.brand{font:13px/1.35 Arial,sans-serif;letter-spacing:.27em;text-transform:uppercase}.brand small{display:block;font-size:9px;letter-spacing:.34em;color:var(--gold);margin-top:.25rem}
+    nav{display:flex;gap:2rem;font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}nav a:hover,.text-link:hover{color:var(--gold)}
+    .hero{display:grid;grid-template-columns:1fr 1fr;min-height:550px}.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(2rem,7vw,7rem)}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}h1{font-size:clamp(3.4rem,6vw,7rem);line-height:1.02;font-weight:400;letter-spacing:-.055em;margin:1.2rem 0}h1 em{font-weight:400;color:var(--gold)}.hero-copy p{max-width:28rem;margin:0 0 2rem;color:#615c55}.button{display:inline-block;border:1px solid var(--ink);padding:.9rem 1.5rem;font:11px Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;transition:.2s}.button:hover{background:var(--ink);color:white}.hero-media{min-height:550px}.photo{position:relative;overflow:hidden;background:#e7e1d8}.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}.photo:hover img{transform:scale(1.035)}.hero-media img{object-position:center}
+    .photo::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.25));pointer-events:none}.photo-logo{position:absolute;z-index:1;right:1rem;bottom:1rem;display:flex;align-items:center;gap:.45rem;color:white;text-shadow:0 1px 5px #222;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;pointer-events:none}.photo-logo-image{width:110px;height:auto;filter:drop-shadow(0 2px 5px #111)}
+    .intro{text-align:center;padding:5rem 1.5rem 3rem}.intro h2,.section-heading h2{font-size:clamp(2.3rem,4vw,4rem);font-weight:400;line-height:1.1;margin:.7rem 0}.intro p{max-width:39rem;margin:1rem auto;color:#655f56}
+    .collection{padding:2rem clamp(1rem,5vw,5rem) 6rem}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding-top:2rem;margin-bottom:2rem}.section-heading p{max-width:25rem;color:#655f56}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2rem 1.4rem}.card .photo{aspect-ratio:1/1.08}.card h3{font-size:1.28rem;font-weight:400;margin:.85rem 0 .15rem}.card p{margin:0;color:#796f63;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.feature{display:grid;grid-template-columns:1fr 1fr;background:#28231e;color:#f8f4ed}.feature .photo{min-height:480px}.feature-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(2rem,6vw,6rem)}.feature h2{font-size:clamp(2.5rem,4vw,4.5rem);font-weight:400;line-height:1.1;margin:1rem 0}.feature p{max-width:29rem;color:#d9cfc0}.feature .eyebrow{color:#c4a471}footer{text-align:center;padding:3rem 1rem;color:#6e665c;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}footer .wordmark{justify-content:center;margin-bottom:1rem}
+    @media(max-width:760px){header{padding:1rem}nav{gap:1rem;font-size:10px}.brand{font-size:11px}.hero,.feature{grid-template-columns:1fr}.hero-copy{padding:4rem 1.5rem}.hero-media{min-height:430px;height:55vh}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem .8rem}.section-heading{display:block}.feature .photo{min-height:390px}.photo-logo{right:.65rem;bottom:.65rem;font-size:8px}.photo-logo-image{width:80px}}
+    @media(max-width:420px){nav a:first-child{display:none}.grid{grid-template-columns:1fr}.card .photo{aspect-ratio:1/1.02}}
+  .photo-logo{display:none}</style>
+</head>
+<body>
+  <div class="announcement">A collection made personal</div>
+  <header><a class="wordmark" href="#top" aria-label="Aya Jewelry home"><span class="monogram">AJ</span><span class="brand">Aya Jewelry<small>The collection</small></span></a><nav aria-label="Main navigation"><a href="#collection">Collection</a><a href="#story">Our style</a></nav></header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><span class="eyebrow">Aya Jewelry</span><h1 id="hero-title">A personal<br><em>kind of luxury.</em></h1><p>Jewelry that keeps a name, a connection, or a moment close. Explore pieces with a story of their own.</p><a class="button" href="#collection">Explore the collection</a></div><div class="hero-media photo"><img src="FINAL_2377.png" alt="Gold name necklace arranged on a dark surface"><span class="photo-logo" aria-hidden="true"><img src="assets/AJ-logo.png" alt="" class="photo-logo-image"></span></div></section>
+    <section class="intro" id="story"><span class="eyebrow">The art of the personal</span><h2>Made to mean more.</h2><p>Names, initials, and meaningful details turn jewelry into something uniquely yours. Discover the silhouettes and styling in the collection below.</p></section>
+    <section class="collection" id="collection"><div class="section-heading"><div><span class="eyebrow">The edit</span><h2>Explore the collection</h2></div><p>Ten looks, each with its own way of making a statement.</p></div><div class="grid" id="products"></div></section>
+    <section class="feature"><div class="photo"><img src="FINAL_2372.png" alt="Two-name gold necklace with a small heart, styled with a white shirt" loading="lazy"><span class="photo-logo" aria-hidden="true"><img src="assets/AJ-logo.png" alt="" class="photo-logo-image"></span></div><div class="feature-copy"><span class="eyebrow">Details to keep close</span><h2>Wear your story.</h2><p>From a single name to the people you hold dear, find a piece that feels like you.</p><a class="button" href="#collection" style="border-color:#d9cfc0;color:#f8f4ed;align-self:flex-start">View the collection</a></div></section>
+  </main>
+  <footer><div class="wordmark"><span class="monogram">AJ</span><span class="brand">Aya Jewelry</span></div><span>Personal pieces. Lasting meaning.</span></footer>
+  <script>
+    const pieces=[
+      ['FINAL_2380.png','Signature Name Necklace','A sculptural name pendant on a rope-style chain'],
+      ['FINAL_2376.png','Heart Name Pendant','A heart-shaped pendant with personalized lettering'],
+      ['FINAL_2379.png','Signature Name Necklace, Styled','A gold name necklace worn with a pale knit top'],
+      ['FINAL_2377.png','Statement Letter Necklace','A gold chain with sparkling letter charms'],
+      ['FINAL_2378.png','Statement Letter Necklace, Styled','A letter charm necklace worn with a white shirt'],
+      ['FINAL_2371.png','Personalized Eyewear Chain','A delicate name chain styled with sunglasses'],
+      ['FINAL_2374.png','Family Name Necklace','Several names arranged along a gold chain'],
+      ['FINAL_2372.png','Two-Name Heart Necklace','Two names joined by a small heart'],
+      ['FINAL_2370.png','Personalized Eyewear Chain, Styled','A name chain worn with sunglasses'],
+      ['FINAL_2375.png','Mother & Child Pendant','An oval pendant with a mother-and-child motif']
+    ];
+    document.querySelector('#products').innerHTML=pieces.map(([file,name,alt])=>`<article class="card"><div class="photo"><img src="${file}" alt="${alt}" loading="lazy"><span class="photo-logo" aria-hidden="true"><img src="assets/AJ-logo.png" alt="" class="photo-logo-image"></span></div><h3>${name}</h3><p>Aya Jewelry collection</p></article>`).join('');
+  </script>
+</body>
+</html>
+
+
