@@ -18,7 +18,7 @@
     .collection{padding:2rem clamp(1rem,5vw,5rem) 6rem}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding-top:2rem;margin-bottom:2rem}.section-heading p{max-width:25rem;color:#655f56}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2rem 1.4rem}.card .photo{aspect-ratio:1/1.08}.card h3{font-size:1.28rem;font-weight:400;margin:.85rem 0 .15rem}.card p{margin:0;color:#796f63;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.feature{display:grid;grid-template-columns:1fr 1fr;background:#28231e;color:#f8f4ed}.feature .photo{min-height:480px}.feature-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(2rem,6vw,6rem)}.feature h2{font-size:clamp(2.5rem,4vw,4.5rem);font-weight:400;line-height:1.1;margin:1rem 0}.feature p{max-width:29rem;color:#d9cfc0}.feature .eyebrow{color:#c4a471}footer{text-align:center;padding:3rem 1rem;color:#6e665c;font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}footer .wordmark{justify-content:center;margin-bottom:1rem}
     @media(max-width:760px){header{padding:1rem}nav{gap:1rem;font-size:10px}.brand{font-size:11px}.hero,.feature{grid-template-columns:1fr}.hero-copy{padding:4rem 1.5rem}.hero-media{min-height:430px;height:55vh}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem .8rem}.section-heading{display:block}.feature .photo{min-height:390px}.photo-logo{right:.65rem;bottom:.65rem;font-size:8px}.photo-logo-image{width:80px}}
     @media(max-width:420px){nav a:first-child{display:none}.grid{grid-template-columns:1fr}.card .photo{aspect-ratio:1/1.02}}
-  .photo-logo{display:none}</style>
+  .photo-logo{display:none}.card.wide .photo{aspect-ratio:16/9}</style>
 </head>
 <body>
   <div class="announcement">A collection made personal</div>
@@ -26,7 +26,7 @@
   <main id="top">
     <section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><span class="eyebrow">Aya Jewelry</span><h1 id="hero-title">A personal<br><em>kind of luxury.</em></h1><p>Jewelry that keeps a name, a connection, or a moment close. Explore pieces with a story of their own.</p><a class="button" href="#collection">Explore the collection</a></div><div class="hero-media photo"><img src="FINAL_2377.png" alt="Gold name necklace arranged on a dark surface"></div></section>
     <section class="intro" id="story"><span class="eyebrow">The art of the personal</span><h2>Made to mean more.</h2><p>Names, initials, and meaningful details turn jewelry into something uniquely yours. Discover the silhouettes and styling in the collection below.</p></section>
-    <section class="collection" id="collection"><div class="section-heading"><div><span class="eyebrow">The edit</span><h2>Explore the collection</h2></div><p>Thirty-four looks, each with its own way of making a statement.</p></div><div class="grid" id="products"></div></section>
+    <section class="collection" id="collection"><div class="section-heading"><div><span class="eyebrow">The edit</span><h2>Explore the collection</h2></div><p>Forty-two looks, each with its own way of making a statement.</p></div><div class="grid" id="products"></div></section>
     <section class="feature"><div class="photo"><img src="FINAL_2372.png" alt="Two-name gold necklace with a small heart, styled with a white shirt" loading="lazy"></div><div class="feature-copy"><span class="eyebrow">Details to keep close</span><h2>Wear your story.</h2><p>From a single name to the people you hold dear, find a piece that feels like you.</p><a class="button" href="#collection" style="border-color:#d9cfc0;color:#f8f4ed;align-self:flex-start">View the collection</a></div></section>
   </main>
   <footer><div class="wordmark"><span class="monogram">AJ</span><span class="brand">Aya Jewelry</span></div><span>Personal pieces. Lasting meaning.</span></footer>
@@ -54,8 +54,16 @@
       ['FINAL_1805.png?v=2','Sparkling Name Necklace','Gold name necklace with sparkling accents'],
       ['FINAL_1801.png','Fatima Baby Bracelet','Gold baby name bracelet with a pink flower charm'],
       ['FINAL_1804.png','Blue Princess Keepsake Set','Personalized blue bow jewelry and keepsake accessories'],
-      ['FINAL_1807.png','Arabic Name Necklace','Gold Arabic name necklace'],
-      ['FINAL_1808.png?v=3','Paired Name Necklaces','Two gold name necklaces with heart accents'],
+      ['WIDE_1807.png','Arabic Name Necklace','Silver Arabic name necklace'],
+      ['WIDE_1808.png','Paired Name Necklaces','Two gold name necklaces with heart accents'],
+      ['WIDE_1810.png','Two-Name Heart Necklace','Gold necklace with two names and a heart'],
+      ['WIDE_1812.png','Family Name Necklaces','Two multi-name gold necklaces'],
+      ['WIDE_1813.png','Crystal Name Necklace','Crystal-set gold name necklace with a heart flourish'],
+      ['WIDE_1814.png','Silver Arabic Heart Necklace','Silver Arabic name necklace with a blue heart gemstone'],
+      ['WIDE_1815.png','Arabic Pendant Necklace','Gold Arabic pendant on a long chain'],
+      ['WIDE_1816.png','Three-Name Gold Necklace','Three gold names along one necklace'],
+      ['WIDE_1817.png','Arabic Name Collection','Five gold necklaces with Arabic names and hearts'],
+      ['WIDE_1818.png','Personalized Keepsake Brooch','Gold safety pin brooch with personalized charms'],
       ['FINAL_2380.png','Signature Name Necklace','A sculptural name pendant on a rope-style chain'],
       ['FINAL_2376.png','Heart Name Pendant','A heart-shaped pendant with personalized lettering'],
       ['FINAL_2379.png','Signature Name Necklace, Styled','A gold name necklace worn with a pale knit top'],
@@ -67,7 +75,7 @@
       ['FINAL_2370.png','Personalized Eyewear Chain, Styled','A name chain worn with sunglasses'],
       ['FINAL_2375.png','Mother & Child Pendant','An oval pendant with a mother-and-child motif']
     ];
-    document.querySelector('#products').innerHTML=pieces.map(([file,name,alt])=>`<article class="card"><div class="photo"><img src="${file}" alt="${alt}" loading="lazy"></div><h3>${name}</h3><p>Aya Jewelry collection</p></article>`).join('');
+    document.querySelector('#products').innerHTML=pieces.map(([file,name,alt])=>`<article class="card ${file.startsWith('WIDE_')?'wide':''}"><div class="photo"><img src="${file}" alt="${alt}" loading="lazy"></div><h3>${name}</h3><p>Aya Jewelry collection</p></article>`).join('');
   </script>
 </body>
 </html>
